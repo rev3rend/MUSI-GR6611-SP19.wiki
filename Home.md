@@ -8,29 +8,7 @@ _Assignments_:
 
 _Software resources_:
 
-[Max/MSP](http://cycling74.com)
-
-[CSound](http://www.csounds.com)
-
-[RTCmix](http://rtcmix.org)
-
-[ChucK](http://chuck.cs.princeton.edu)
-
-[SuperCollider](http://supercollider.github.io)
-
-[PureData](http://puredata.info)
-
-[Processing](http://processing.org)
-
-[P5.js](http://p5js.org)
-
-[Tone.js](https://tonejs.github.io)
-
-[p5.func](https://idmnyu.github.io/p5.js-func/)
-
-[Cinder](http://libcinder.org)
-
-[OpenFrameworks](http://openframeworks.cc)
+[Max/MSP](http://cycling74.com) / [CSound](http://www.csounds.com) / [RTCmix](http://rtcmix.org) / [ChucK](http://chuck.cs.princeton.edu) / [SuperCollider](http://supercollider.github.io) / [PureData](http://puredata.info) / [Processing](http://processing.org) / [P5.js](http://p5js.org) / [Tone.js](https://tonejs.github.io) / [p5.func](https://idmnyu.github.io/p5.js-func/) / [Cinder](http://libcinder.org) / [OpenFrameworks](http://openframeworks.cc)
 
 _Hardware resources_:
 
