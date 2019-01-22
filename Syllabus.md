@@ -63,36 +63,30 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 Class 1 (1/22): The problem of perception.  The problem of mapping.  An overview of the class and the history and repertoire of procedural composition. 
 
-Class 2 (9/15): Indeterminacy and aleatoric music.  Dice games and the legacy of divination theory.  Introduction to procedural programming for classical CM languages (Csound).
+Class 2 (1/29): Indeterminacy and aleatoric music.  Dice games and the legacy of divination theory.  Introduction to procedural programming for classical CM languages (Csound).
 
-Class 3 (9/22): Stochastic music and probability systems.  Random distributions and Markov chains.  Assigntment 1 due.
+Class 3 (2/5): Stochastic music and probability systems.  Random distributions and Markov chains.  Assigntment 1 due.
 
-Class 4 (9/29): Data mining.  The world as your noise source.
+Class 4 (2/12): Data mining.  The world as your noise source.
 
-Class 5 (10/6): Rule-based composition.  Generative (process) music, automata, and formal grammars.
+Class 5 (2/19): Rule-based composition.  Generative (process) music, automata, and formal grammars.
 
-Class 6 (10/14): This is a Tuesday.  Guest speaker.  Assignment 2 due.
+Class 6 (2/26): This is a Tuesday.  Guest speaker.  Assignment 2 due.
 
-Class 7 (10/20): Midterm critique / discussion.
+Class 7 (3/5): Midterm critique / discussion.
 
-Class 8 (10/27): Equation-mining and iterative functions.  Playing with real-time systems.
+Class 8 (3/12): Equation-mining and iterative functions.  Playing with real-time systems.
 
-Class 9 (11/3): Guest speaker.  Luke in California.
+Class 9 (3/26): Guest speaker.  Luke in California.
 
-Class 10 (11/10): Neural nets and genetic algorithms.
+Class 10 (4/2): Neural nets and genetic algorithms.
 
-Class 11 (11/17): Mapping for synthesis, sound collage, and signal processing.  Assignment 3 due.
+Class 11 (4/9): Mapping for synthesis, sound collage, and signal processing.  Assignment 3 due.
 
-Class 12 (11/24): Mapping for interactive works.  Machine musicianship.
+Class 12 (4/16): Mapping for interactive works.  Machine musicianship.
 
-Class 13 (12/1): Guest speaker.  Private meetings.
+Class 13 (4/23): Guest speaker.  Private meetings.
 
-Class 14 (12/8): Final critique and preparations for performance.
-
-CLASS FINAL PERFORMANCE TBA!!!
+Class 14 (4/30): Final critique and preparations for performance.
 
 Enjoy the class!
-
-**Students with Disabilities**
-
-Academic accommodations are available for students with documented disabilities. Please contact the Moses Center for Students with Disabilities at 212-998-4980 for further information.  
