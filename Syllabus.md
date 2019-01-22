@@ -53,8 +53,11 @@ In addition, we have make a Slack for the class.  I’ll show everyone how to si
 All of you will be expected to make brief studies in the domains studied in the course, as well as develop a final project for the course. Your final project can be a piece of music for fixed, interactive, analog, digital, media, a piece of software or hardware, or something in between. Whatever the case, there will be a class presentation at the end of the semester where we can all play our final projects for each other and our friends.  As a result, the work breakdown for the class is as follows:
 
 • Everyone needs to show up and participate in class. (30%)
+
 • Everyone needs to complete three sketches which we will all do as a class.  These sketches are simple conceptual assignments the different approaches we take in the class. (25%)
+
 • I’d like everyone to keep an online journal/blog/wiki/whatever containing information about their final project goals and progress as it emerges. (15%)
+
 • Everyone needs to create a final project. Everyone will be expected to participate in a mid-term critique as well as a group presentation at the end of the term.  Group work is welcome as is the integration of your work into projects for other classes / your thesis / etc, though for the class presentation a more scaled-down execution of the work may be necessary.  If you work in a group please remember that everyone in the group will receive the same grade; I will not attempt to discern any difference in contribution among the members of a group. (30%) 
 
 **Class Schedule**
