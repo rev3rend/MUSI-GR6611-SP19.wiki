@@ -18,6 +18,8 @@ _Hardware resources_:
 
 [Buchla 100 Series Manual, 1969](http://synthpalace.com/SynthPDFs/Buchla%20100%20Manual.pdf)
 
+[Make Noise Shared System](http://www.makenoisemusic.com/synthesizers/black-and-gold-shared-system-plus)
+
 _Fun books to read_:
 
 Computer music books:
@@ -43,4 +45,3 @@ Theory books:
 [Gareth Loy, Musimathics, Vol 2.](https://www.amazon.com/Musimathics-Mathematical-Foundations-Music-2/dp/0262122855)
 
 [Dmitri Tymoczko, A Geometry of Music: Harmony and Counterpoint in the Extended Common Practice](https://www.amazon.com/dp/0195336674/)
-
