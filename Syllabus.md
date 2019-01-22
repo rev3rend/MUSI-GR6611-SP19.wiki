@@ -61,7 +61,7 @@ All of you will be expected to make brief studies in the domains studied in the 
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, some guest speakers will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-Class 1 (9/8): The problem of perception.  The problem of mapping.  An overview of the class and the history and repertoire of procedural composition. 
+Class 1 (1/22): The problem of perception.  The problem of mapping.  An overview of the class and the history and repertoire of procedural composition. 
 
 Class 2 (9/15): Indeterminacy and aleatoric music.  Dice games and the legacy of divination theory.  Introduction to procedural programming for classical CM languages (Csound).
 
