@@ -32,6 +32,8 @@ Hi there.
 
 The theme of this semester's _Sound: Advanced Topics_ course is synthesis and signal processing, approached less from an engineering standpoint and more from the position of historical and contemporary sound, music, and arts practice. We will focus on learning the ways in which practical signal-processing algorithms in the time, frequency, and spatial (image-processing) domains can be leveraged for experimental works of fixed and interactive media. 
 
+This class riffs a bit on a course that was taught for years at Princeton called _Transforming Reality by Computer_, taught by Paul Lansky, Perry Cook, Ken Stieglitz, and others.
+
 In this class, we'll work in depth with the CMCs historic collection of analog modular synthesizers, as well as with creating DSP code using Max/MSP and maybe a couple of other things, including RTcmix. One objective of the course will be to develop a shared body of practice around how to integrate these machines with computers, microcontrollers, and other more modern devices to expand the range of things we can make with them. Along the way, we'll look at the rhetoric of synthesizers and effects processing, the ways in which signals are central, cross-culturally and historically, to human communication, and how they can be used as prompts for creative responses. 
 
 **Prerequisites / Software**
