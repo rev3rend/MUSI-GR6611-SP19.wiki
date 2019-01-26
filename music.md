@@ -10,6 +10,10 @@ Luciano Berio, [Thema - Ommagio a Joyce](https://www.youtube.com/watch?v=jV_76OZ
 
 Max Mathews & Joan Miller, [Bicycle Built For Two](https://www.youtube.com/watch?v=ZFUVR-clo8g) (1961)
 
+Morton Subotnick, [Silver Apples of The Moon](https://www.youtube.com/watch?v=3G1hRNLlYpg) (1967)
+
+Suzanne Ciani, [Buchla Concerts](https://www.youtube.com/watch?v=7vZGeHBfxU0&t=1489s) (1975)
+
 Jean-Claude Risset, [Sud](https://www.youtube.com/watch?v=Fhj2O4jToKI) (1985)
 
 Éliane Radigue, [Jetsun Mila](https://www.youtube.com/watch?v=oneBG6N0_uY) (1987)
@@ -21,4 +25,3 @@ Brad Garton, [Rough Raga Riffs](http://sites.music.columbia.edu/brad/music/mp3/R
 John Oswald, [Plexure](https://www.youtube.com/watch?v=3eZQq9ebtEg) (1993)
 
 Natasha Barrett, [Racing Unseen](https://www.youtube.com/watch?v=3QW9V70yXQQ) (1996)
-
