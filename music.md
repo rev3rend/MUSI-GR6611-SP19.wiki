@@ -12,6 +12,18 @@ Max Mathews & Joan Miller, [Bicycle Built For Two](https://www.youtube.com/watch
 
 Morton Subotnick, [Silver Apples of The Moon](https://www.youtube.com/watch?v=3G1hRNLlYpg) (1967)
 
+Akimichi Takeda, [Panoramic Sonore] (1974) 
+
+Kenjiro Ezaki
+
+Faye-Ellen Silverman
+
+Alice Shields
+
+Judy
+
+Pril Smiley
+
 Suzanne Ciani, [Buchla Concerts](https://www.youtube.com/watch?v=7vZGeHBfxU0&t=1489s) (1975)
 
 Laurie Spiegel, [The Expanding Universe](https://www.youtube.com/watch?v=KD8hkveKmYQ) (1980)
