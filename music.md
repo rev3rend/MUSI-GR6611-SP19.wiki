@@ -14,6 +14,8 @@ Morton Subotnick, [Silver Apples of The Moon](https://www.youtube.com/watch?v=3G
 
 Suzanne Ciani, [Buchla Concerts](https://www.youtube.com/watch?v=7vZGeHBfxU0&t=1489s) (1975)
 
+Laurie Spiegel, [The Expanding Universe](https://www.youtube.com/watch?v=KD8hkveKmYQ) (1980)
+
 Jean-Claude Risset, [Sud](https://www.youtube.com/watch?v=Fhj2O4jToKI) (1985)
 
 Éliane Radigue, [Jetsun Mila](https://www.youtube.com/watch?v=oneBG6N0_uY) (1987)
