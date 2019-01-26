@@ -4,7 +4,7 @@ Take a look at the [[Syllabus]].
 
 _Assignments_:
 
-(coming soon)
+Listen to some [[music]].
 
 _Software resources_:
 
