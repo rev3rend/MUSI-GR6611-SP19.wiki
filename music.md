@@ -14,13 +14,10 @@ Morton Subotnick, [Silver Apples of The Moon](https://www.youtube.com/watch?v=3G
 
 Akimichi Takeda, [Panoramic Sonore] (1974) 
 
-Kenjiro Ezaki
-
 Faye-Ellen Silverman
 
 Alice Shields
 
-Judy Klein
 
 Pril Smiley
 
@@ -39,3 +36,5 @@ Brad Garton, [Rough Raga Riffs](http://sites.music.columbia.edu/brad/music/mp3/R
 John Oswald, [Plexure](https://www.youtube.com/watch?v=3eZQq9ebtEg) (1993)
 
 Natasha Barrett, [Racing Unseen](https://www.youtube.com/watch?v=3QW9V70yXQQ) (1996)
+
+Judy Klein, [The Wolves of Bays Mountain](http://sites.bxmc.poly.edu/~lukedubois/download/wolves.mp3) (1998)
